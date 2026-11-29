@@ -11,11 +11,12 @@ function MyApp({ Component, pageProps }) {
 
   return (<>
     <Head>
+      <title>Latent Taxonomy — Sparse Autoencoder Feature Explorer</title>
       <link rel="icon" href={`${basePath}/favicon.ico`} />
     </Head>
     <Component {...pageProps} />
     {process.env.NODE_ENV === 'production' && (
-      <GoogleAnalytics gaId="G-42X5GRN7RD" />
+      <GoogleAnalytics gaId="G-W8EM95KSJZ" />
     )}
   </>)
 }
